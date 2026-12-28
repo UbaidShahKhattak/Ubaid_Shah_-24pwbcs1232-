@@ -1,18 +1,30 @@
 # Web Technologies Lab Portfolio
 
+A collection of HTML and CSS exercises and sample interfaces completed for the Web Technologies Lab.
+
 **Student:** Ubaid Shah  
 **Course:** CS 224L Web Technologies Lab  
 **Lecturer:** Mr. Mohammad  
-**Department:** Computer Science, University of Engineering & Technology, Peshawar  
+**Department:** Computer Science, University of Engineering & Technology, Peshawar
 
-## Project Description
-This repository contains my web technologies lab exercises, including:
+## Explore the exercises
 
-- Lab 2: Navigation Menu (`navigation.html`)
-- Lab 4: Student Registration Form (`registration.html`)
-- Portfolio Landing Page (`index.html`)
-- Cross-page navigation implementation
+Open any HTML file directly in a browser. These are standalone static exercises; no package installation or build step is required for the individual pages.
+
+| Topic | Example |
+| --- | --- |
+| Introductory HTML | [index.html](index.html) |
+| Navigation and linked pages | [navigation.html](navigation.html), [cross_page_navigation.html](cross_page_navigation.html) |
+| Student registration | [registration.html](registration.html) |
+| Portfolio page | [my_portfolio.html](my_portfolio.html) |
+| CSS layouts | [Flexbox](exercises/flexbox-exercise.html), [Grid](exercises/css_grid.html) |
+| Responsive design | [Mobile-first layout](exercises/mobile-first-exercise.html), [Media queries](exercises/media-exercise.html) |
+| UI practice | [Dashboard](exercises/dashboard-exercise.html), [Card layout](Card_componnt_design.html) |
+
+Additional exercises are in [exercises/](exercises/) and their styles are in [style/](style/). Other paired HTML/CSS examples are at the repository root.
 
 ## GitHub Pages
-The live portfolio website can be accessed here:  
-[Ubaid Shah Portfolio](https://your-username.github.io/your-repository-name/)
+
+If GitHub Pages is enabled for this repository, use the deployment URL shown in **Settings → Pages**. The default landing page is `index.html`; the separate personal portfolio exercise is `my_portfolio.html`.
+
+This repository is an academic lab portfolio. Original exercise files and assessment material are preserved.
