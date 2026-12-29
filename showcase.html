@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Five standalone HTML and CSS exercises from a Web Technologies Lab portfolio.">
+<title>Web Technologies Lab — Exercise Showcase</title>
+<style>
+  :root { color-scheme:light; font-family:system-ui,sans-serif; background:#f3f6fb; color:#142031; }
+  * { box-sizing:border-box; }
+  body { margin:0; }
+  main { max-width:1040px; margin:auto; padding:clamp(1.5rem,5vw,4rem); }
+  header { margin-bottom:2rem; }
+  .eyebrow { color:#204d9d; text-transform:uppercase; font-size:.75rem; letter-spacing:.12em; font-weight:750; }
+  h1 { font-size:clamp(2rem,5vw,3.3rem); line-height:1.1; margin:.4rem 0 1rem; }
+  p { line-height:1.6; color:#48566b; }
+  .intro { max-width:64ch; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:1rem; }
+  article { background:white; border:1px solid #d7e0ef; border-radius:1rem; padding:1.25rem; display:flex; flex-direction:column; }
+  h2 { font-size:1.2rem; margin:.2rem 0 .3rem; }
+  article p { flex:1; margin:0 0 1.25rem; font-size:.95rem; }
+  a { color:#173f90; font-weight:650; text-underline-offset:.2em; }
+  a:focus-visible { outline:3px solid #4169d9; outline-offset:4px; }
+  footer { font-size:.9rem; margin-top:2rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="eyebrow">Academic project portfolio</div>
+  <h1>Web Technologies Lab</h1>
+  <p class="intro">A curated selection of original HTML and CSS exercises. Explore layout patterns, responsive design, and interface practice directly in your browser.</p>
+</header>
+<section class="grid" aria-label="Exercise demos">
+  <article><h2>Flexbox navigation</h2><p>A navigation layout built with CSS Flexbox.</p><a href="exercises/flexbox-exercise.html">Open Flexbox exercise</a></article>
+  <article><h2>CSS Grid gallery</h2><p>A responsive photo gallery demonstrating grid layouts.</p><a href="exercises/css_grid.html">Open CSS Grid exercise</a></article>
+  <article><h2>Mobile-first landing page</h2><p>A layout that adapts from smaller screens upward.</p><a href="exercises/mobile-first-exercise.html">Open mobile-first exercise</a></article>
+  <article><h2>Media query demo</h2><p>Explore how a page responds to viewport width.</p><a href="exercises/media-exercise.html">Open media query exercise</a></article>
+  <article><h2>Dashboard layout</h2><p>A static example of an admin interface layout.</p><a href="exercises/dashboard-exercise.html">Open dashboard exercise</a></article>
+</section>
+<footer><p>These are educational frontend exercises, not production services. The original coursework is preserved in the source repository.</p></footer>
+</main>
+</body>
+</html>
