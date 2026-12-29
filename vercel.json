@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p dist/exercises dist/style && cp showcase.html dist/index.html && cp exercises/flexbox-exercise.html exercises/css_grid.html exercises/mobile-first-exercise.html exercises/media-exercise.html exercises/dashboard-exercise.html dist/exercises/ && cp style/flexbox.css style/css_grid.css style/mobile-first.css style/media.css style/dashboard.css dist/style/",
+  "outputDirectory": "dist"
+}
