@@ -23,6 +23,12 @@ Open any HTML file directly in a browser. These are standalone static exercises;
 
 Additional exercises are in [exercises/](exercises/) and their styles are in [style/](style/). Other paired HTML/CSS examples are at the repository root.
 
+## Hosted exercise showcase (Vercel)
+
+The included `vercel.json` builds an intentionally curated showcase of five standalone exercises. It copies `showcase.html` to `dist/index.html` and includes only the matching HTML pages and CSS files. Other coursework, personal pages, screenshots and reports are not served by this deployment.
+
+Import this repository on Vercel using its root directory. The configuration skips dependency installation and selects the static `dist` output.
+
 ## GitHub Pages
 
 If GitHub Pages is enabled for this repository, use the deployment URL shown in **Settings → Pages**. The default landing page is `index.html`; the separate personal portfolio exercise is `my_portfolio.html`.
